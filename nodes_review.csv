@@ -1,0 +1,16 @@
+id,user_id,produk_id,rating,komentar,tanggal
+R001,U001,P018,3,"Pengiriman cepat, kualitas oke.",2024-02-08
+R002,U004,P019,5,"Recommended banget, akan beli lagi.",2024-08-08
+R003,U007,P012,3,"Kualitas premium, worth it.",2024-04-17
+R004,U010,P025,5,"Sesuai deskripsi, mantap!",2024-11-13
+R005,U015,P001,3,"Kualitas premium, worth it.",2024-07-29
+R006,U017,P006,5,"Pengiriman cepat, kualitas oke.",2024-07-14
+R007,U019,P008,3,"Barang ori, segel masih bagus.",2024-06-28
+R008,U020,P008,3,"Produk sangat bagus, sesuai ekspektasi!",2024-12-03
+R009,U022,P011,4,"Pengiriman cepat, kualitas oke.",2024-05-22
+R010,U023,P021,5,"Sesuai deskripsi, mantap!",2024-12-13
+R011,U024,P001,3,"Puas dengan produknya, terima kasih!",2024-04-01
+R012,U025,P002,3,"Sesuai deskripsi, mantap!",2024-06-25
+R013,U026,P014,5,"Pengiriman cepat, kualitas oke.",2024-07-16
+R014,U028,P002,5,"Sesuai deskripsi, mantap!",2024-01-01
+R015,U030,P014,3,"Kualitas premium, worth it.",2024-11-15

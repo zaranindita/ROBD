@@ -1,0 +1,26 @@
+id,nama,kategori_id,harga,stok
+P001,Laptop ASUS VivoBook,K001,7500000,15
+P002,Smartphone Samsung A54,K001,4200000,30
+P003,Earbuds TWS,K001,350000,50
+P004,Smartwatch Xiaomi,K001,600000,25
+P005,Keyboard Mechanical,K001,450000,20
+P006,Kaos Polos Premium,K002,120000,100
+P007,Celana Jeans Slim,K002,250000,60
+P008,Sepatu Sneakers,K002,500000,40
+P009,Jaket Hoodie,K002,300000,55
+P010,Tas Ransel Laptop,K002,350000,35
+P011,Kopi Arabika 500g,K003,85000,80
+P012,Madu Hutan Murni,K003,120000,45
+P013,Snack Sehat Mix,K003,50000,90
+P014,Susu Oat 1L,K003,35000,70
+P015,Granola Bar 10pcs,K003,75000,60
+P016,Sepatu Lari Nike,K004,1200000,25
+P017,Raket Badminton,K004,350000,30
+P018,Matras Yoga,K004,280000,20
+P019,Dumbbell 5kg Pair,K004,400000,15
+P020,Jersey Futsal,K004,180000,50
+P021,Serum Vitamin C,K005,150000,80
+P022,Sunscreen SPF50,K005,95000,100
+P023,Shampoo Herbal,K005,65000,75
+P024,Masker Wajah Clay,K005,55000,90
+P025,Body Lotion Aloe,K005,80000,65
